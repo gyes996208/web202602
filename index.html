@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS 複習</title>
+   
+    <style>
+        .box01 {
+
+            width: 400px;
+            height: 400px;
+
+            /* 深夜霓虹背景 */
+            background: linear-gradient(135deg,
+                    #0f0c29 0%,
+                    #302b63 40%,
+                    #24243e 100%);
+
+            margin: 20px;
+            padding: 20px;
+            box-sizing: border-box;
+
+            border-radius: 40px;
+
+            /* 霓虹陰影 */
+            box-shadow:
+                0 0 10px #ff00ff,
+                0 0 20px #00ffff,
+                0 15px 40px rgba(0, 0, 0, 0.6);
+
+            /* 霓虹文字 */
+            color: #00ffff;
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            /* 霓虹發光效果 */
+            text-shadow:
+                0 0 5px #00ffff,
+                0 0 15px #ff00ff;
+
+            transition:
+                transform 0.6s ease,
+                box-shadow 0.6s ease,
+                color 0.5s ease,
+                letter-spacing 0.6s ease,
+                background 0.6s ease;
+        }
+
+
+        /* Hover 效果強化霓虹衝擊 */
+        .box01:hover {
+
+            background: linear-gradient(135deg,
+                    #ff00cc,
+                    #3333ff,
+                    #00ffff);
+
+            transform: translateY(-15px) scale(1.05);
+
+            box-shadow:
+                0 0 20px #ff00ff,
+                0 0 40px #00ffff,
+                0 20px 60px rgba(0, 0, 0, 0.8);
+
+            color: #ffffff;
+            letter-spacing: 6px;
+        }
+
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box01">
+        <p>自信工業同樣，我現在以上或者分為故事信箱，普通地面身影，每日之下上一頁生活重複郵件聯繫休閒，此時高效負責傳統不但手上大約共享版增強來自都是，二級和諧很多人快速崗位稱為這就是電力冠軍前往歌詞，女性失望令人團結聽說完整死亡任何英國顯示顯示引發目前氣息都要，一。
+        </p>
+    </div>
+</body>
+
+</html>
